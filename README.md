@@ -38,16 +38,11 @@ The dashboard helps analyze sales trends, product performance, customer purchasi
 ## 🖼️ Dashboard Preview
 (Add your dashboard screenshot here)
 
-## 📂 Project Files
-- `Retail_Sales_Dashboard.pbix` – Power BI dashboard file.
-- `Dashboard.png` – Dashboard preview image.
-
-## 💡 Skills Demonstrated
+#💡 Skills Demonstrated
 - Data Visualization
 - Data Analysis
 - Dashboard Development
 - Business Intelligence
 - Analytical Thinking
 
-## 👩‍💻 Author
-Created as a Retail Sales Data Analytics project using Microsoft Power BI.
+
