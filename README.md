@@ -35,14 +35,3 @@ The dashboard helps analyze sales trends, product performance, customer purchasi
 - Explored sales performance across different regions.
 - Presented data in an easy-to-understand dashboard.
 
-## 🖼️ Dashboard Preview
-(Add your dashboard screenshot here)
-
-#💡 Skills Demonstrated
-- Data Visualization
-- Data Analysis
-- Dashboard Development
-- Business Intelligence
-- Analytical Thinking
-
-
